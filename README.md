@@ -1,8 +1,8 @@
-# Secure Substation CVD Diagram
+# Secure Substation CVD
 
-Interactive static-flow architecture diagram for the **Cisco Secure Substation 1.1** Validated Design (CVD). The diagram shows network zones, security controls, and traffic flows across the substation reference architecture.
+Interactive static-flow architecture for the **Cisco Secure Substation** Validated Design (CVD). Shows network zones, security controls, and traffic flows across the substation reference architecture.
 
-## View the diagram
+## View
 
 Open [`index.html`](index.html) in a browser, or use [GitHub Pages](https://marcusjsmith.github.io/secure-substation-diagram/) once Pages is enabled.
 
