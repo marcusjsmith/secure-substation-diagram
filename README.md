@@ -4,7 +4,7 @@ Interactive static-flow architecture for the **Cisco Secure Substation** Validat
 
 ## View
 
-Open [`index.html`](index.html) in a browser, or use [GitHub Pages](https://marcusjsmith.github.io/secure-substation-diagram/) once Pages is enabled.
+Open [`index.html`](index.html) in a browser, or use [GitHub Pages](https://marcusjsmith.github.io/secure-substation-cvd/).
 
 ## Features
 
